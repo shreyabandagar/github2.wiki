@@ -21,6 +21,34 @@ A container is a lightweight, portable, and isolated environment that runs a pie
 6) Hypervisor
 A hypervisor (also called a virtual machine monitor or VMM) is a software layer that enables the creation and management of virtual machines(VMs) by allocating physical resources each VM.
 
+Afternoon Session:
+
+docker container rundname nginx-1 p. 88:89 nginx
+
+docker container is
+
+docker swarm init-advertise-addr-192.168.0.13
+
+docker swarm jain-token
+
+SWMTKN-1-621hdy7u66x8158nnvq45ce7hw665sdnt. yr 5mh v6apsw7t
+
+b2tt-626ezmw641rg04hr67cgoqjke 192.168.0.13:2377
+
+ssh-keygen
+
+Myscoservices:-
+
+Afterlaunch:-
+
+cd ..
+
+cd/var/www/html
+
+Add an index.html file in this directory
+
+#sustemctl start apache2
+
  
 
 
