@@ -71,6 +71,24 @@ The top-level directory is the root filesystem and contains all of the files req
 /root The home directory for the root user
 /sbin This directory contains executables used for system administration (b system files).
 
+#Day 05
+https://kubernetes.io/releases/download/
+https://community.chocolatey.org/courses/installation/installing?method=installing-chocolatey
+Go to docker hub & login 
+
+docker pull hello-world
+docker images
+docker run hello-world 
+
+Search "busybox" in Docker Hub 
+
+docker pull busybox:1.32.0
+docker images 
+docker run busybox:latest
+https://www.freelancer.in/
+docker pull elmsln/haxcms
+docker run -p 80:80 elmsln/haxcms
+
  
 
 
